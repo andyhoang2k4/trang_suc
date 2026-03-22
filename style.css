@@ -1,0 +1,618 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+.container{
+    width:1000px;
+    margin:auto;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: poppins;
+}
+
+a{
+    text-decoration: none;
+}
+
+ul{
+    list-style: none;
+}
+
+:root{
+    --main-color: #ef78a0;
+    --main-light-color: #fffbf0;
+
+}
+
+header{
+    display: flex;
+    flex-direction: column;
+    background-color:#ffffff;
+    width: 100%;
+}
+
+/* ===== Top Bar ===== */
+.header-top-bar{
+    border-bottom: 1px solid #f5f5f5;
+    padding: 10px 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header-top-bar span{
+    color: #474747;
+    font-size: 0.8rem;
+    letter-spacing: 0.3px;
+    font-weight: 400;
+}
+
+/* ===== Navigation ===== */
+.navigation{
+    display: flex;
+    align-items: center;
+    padding: 25px 40px;     /* cho thoáng hơn */
+    max-width: 1200px;
+    width: 100%;
+    margin: auto;
+}
+
+.logo{
+    height: 60px;
+}
+
+.logo img{
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+}
+
+/* menu nằm giữa */
+.menu{
+    display: flex;
+    margin: 0 auto;   /* đẩy vào giữa */
+}
+
+.menu li a{
+    padding: 3px 10px;
+    margin: 0px 15px;
+    color: #3b3b3b;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+    font-size: 0.9rem;
+    transition: all ease 0.3s;
+}
+
+.menu li a:hover,
+.menu li a.active{
+    color: var(--main-color);
+}
+
+/* icon sát phải */
+.right-nav{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    grid-gap: 10px;
+    margin-left: auto;
+}
+
+.right-nav a{
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background-color: var(--main-light-color);
+    position: relative;
+}
+
+.right-nav a i{
+    color: #4b4b4b;
+}
+
+.right-nav a span{
+    position: absolute;
+    top: -7px;
+    right: -7px;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    color: #ffffff;
+    background-color: #ef78a0;
+    font-weight: 500;
+    font-size: 0.6rem;
+}
+
+/*banner*/
+#main-banner{
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+}
+
+.main-banner-box img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ===== POPULAR ===== */
+#popular{
+    max-width: 1200px;
+    width: 90%;
+    margin: 50px auto;
+}
+
+#popular h2{
+    color:#d63384;
+    font-size: 1.6rem;
+    font-weight: 600;
+    align-items: center;
+}
+
+/* container ngoài */
+.popular-dress-container{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-gap: 50px;
+    margin-top: 20px;
+    align-items: flex-start;
+}
+
+/* grid sản phẩm */
+.popular-product-container{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 40px;
+}
+
+/* từng sản phẩm */
+.product-box{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+/* khung ảnh */
+.product-box-img{
+    width: 100%;
+    max-height: 400px;
+    height: 100%;
+    padding: 20px;
+    border-radius: 5px;
+    position: relative;
+    background-color: #f7f7f7;
+    transition: all ease 0.3s;
+}
+
+.product-box-img:hover{
+    opacity: 0.8;
+}
+
+.product-box-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* label góc */
+.product-box-img span{
+    position: absolute;
+    right: 5px;
+    top: 5px;
+    font-size: 0.8rem;
+    color: #ffffff;
+    background-color: #ef78a0;
+    border-radius: 3px;
+    padding: 2px 10px;
+}
+
+/* text sản phẩm */
+.product-box-text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* tên */
+.product-text-title{
+    color: #000000;
+    font-size: 1rem;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+/* giá */
+.product-box-text span{
+    color: #a02828;
+    font-size: 0.9rem;
+    margin-top: 5px;
+}
+/*intro*/
+/* ===== INTRO ===== */
+.intro{
+    max-width: 1200px;   /* full đẹp hơn 1000px */
+    width: 90%;
+    margin: 60px auto;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+/* phần chữ */
+.intro-text{
+    flex: 1;
+}
+
+.intro-text h2{
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #d63384;
+}
+
+.intro-text p{
+    font-size: 15px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* phần ảnh */
+.intro-banner{
+    flex: 1;
+}
+
+.intro-banner img{
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px){
+    .intro{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .intro-banner img{
+        height: 250px;
+    }
+}
+/* ===== FOOTER ===== */
+#footer{
+    width: 100%; /* đảm bảo full ngang */
+    background-color: #fff0f6;
+    padding-top: 50px;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* bỏ max-width */
+.footer-container{
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+}
+/* box */
+.footer-box{
+    display: flex;
+    flex-direction: column;
+}
+
+/* logo */
+.footer-logo img{
+    width: 120px;
+    margin-bottom: 15px;
+}
+
+/* text */
+.footer-box p{
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* title */
+.footer-box strong{
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: #d63384;
+}
+
+/* list */
+.footer-box ul{
+    padding: 0;
+}
+
+.footer-box ul li{
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+/* link */
+.footer-box ul li a{
+    color: #555;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-box ul li a:hover{
+    color: #d63384;
+    padding-left: 5px;   /* hiệu ứng trượt nhẹ */
+}
+
+/* social */
+.footer-social{
+    margin-top: 15px;
+}
+
+.footer-social a{
+    margin-right: 10px;
+    color: #d63384;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.footer-social a:hover{
+    color: #ff85a2;
+    transform: scale(1.2);  /* zoom icon */
+}
+
+/* ===== FOOTER BOTTOM ===== */
+.footer-bottom{
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    background-color: #ffd6e8;
+    font-size: 14px;
+    color: #555;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 992px){
+    .footer-container{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px){
+    .footer-container{
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .footer-social{
+        justify-content: center;
+    }
+}
+
+/* bottom */
+.footer-bottom{
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    background-color: #ffd6e8;
+    font-size: 14px;
+    color: #db407e;
+}
+/* social icon */
+.footer-social{
+    margin-top: 15px;
+}
+
+.footer-social a{
+    margin-right: 10px;
+    color: #d63384;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.footer-social a:hover{
+    color: #ff85a2;
+}
+
+/* ===== FOOTER BOTTOM ===== */
+.footer-bottom{
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    background-color: #ffd6e8;
+    font-size: 14px;
+    color: #555;
+}
+/* NEWS BANNER */
+#news-banner{
+    height: 300px;
+    background: linear-gradient(rgba(255,192,203,0.4), rgba(255,192,203,0.4)),
+    url('../images/banner1.jpg') no-repeat center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.news-banner-text{
+    text-align: center;
+    color: white;
+}
+
+.news-banner-text h1{
+    font-size: 40px;
+}
+
+.news-banner-text p{
+    font-size: 16px;
+}
+
+
+/* NEWS SECTION */
+#news{
+    padding: 60px 20px;
+    background-color: #fff0f6;
+}
+
+.news-container{
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+/* CARD */
+.news-box{
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.news-box:hover{
+    transform: translateY(-5px);
+}
+
+/* IMAGE */
+.news-img img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+/* TEXT */
+.news-text{
+    padding: 20px;
+}
+
+.news-text span{
+    font-size: 12px;
+    color: #999;
+}
+
+.news-title{
+    display: block;
+    font-size: 18px;
+    font-weight: 600;
+    margin: 10px 0;
+    color: #d63384;
+    text-decoration: none;
+}
+
+.news-text p{
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.news-text a:last-child{
+    font-size: 14px;
+    color: #d63384;
+    text-decoration: none;
+    font-weight: 500;
+}
+/* ABOUT BANNER */
+#about-banner{
+    height: 300px;
+    background: linear-gradient(rgba(255,192,203,0.4), rgba(255,192,203,0.4)),
+    url('../images/banner1.jpg') no-repeat center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-banner-text{
+    text-align: center;
+    color: white;
+}
+
+.about-banner-text h1{
+    font-size: 40px;
+}
+
+.about-banner-text p{
+    font-size: 16px;
+}
+
+
+/* ABOUT SECTION */
+#about{
+    padding: 60px 20px;
+    background-color: #fff0f6;
+}
+
+/* STORY */
+.about-container{
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.about-img img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+.about-text h2{
+    color: #d63384;
+    margin-bottom: 15px;
+}
+
+.about-text p{
+    color: #555;
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+
+/* VALUES */
+.about-values{
+    max-width: 1100px;
+    margin: 60px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+}
+
+.value-box{
+    background: white;
+    text-align: center;
+    padding: 30px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.value-box:hover{
+    transform: translateY(-5px);
+}
+
+.value-box i{
+    font-size: 30px;
+    color: #d63384;
+    margin-bottom: 10px;
+}
+
+.value-box h3{
+    margin-bottom: 10px;
+}
+
+.value-box p{
+    font-size: 14px;
+    color: #555;
+}
